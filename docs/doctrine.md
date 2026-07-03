@@ -132,3 +132,8 @@ permalink: /doctrine/
   Pas de données internes, pas de comptes pro, pas d'outils autonomes non contrôlés :
   l'IA oui, mais jamais au détriment de la sécurité.
 </div>
+
+<p class="page-intro" style="margin-top: 2rem;">
+  Vous travaillez avec un industriel ou un prestataire sur une solution intégrant de l'IA ?
+  Partagez-lui la page <a href="{{ '/principes-industriels/' | relative_url }}">Principes d'usage de l'IA pour les industriels →</a>
+</p>

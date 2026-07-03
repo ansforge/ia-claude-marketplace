@@ -262,6 +262,47 @@
 .decision-card--standby     { border-color: #6c757d; background: #f1f3f5; }
 .decision-card--nogo        { border-color: #b30000; background: #fdecea; }
 
+/* ── Principes industriels page ── */
+.vigilance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin: 1.5rem 0 2rem;
+}
+@media (max-width: 900px) { .vigilance-grid { grid-template-columns: 1fr; } }
+.vigilance-card {
+  padding: 1.5rem;
+  background: #fff8e6;
+  border-left: 4px solid #c98a00;
+  border-radius: 0.5rem;
+}
+.vigilance-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+.vigilance-card h3 { font-size: 1.25rem; font-weight: 700; margin: 0 0 0.5rem; }
+.vigilance-card p { font-size: 1.1rem; color: #495057; margin: 0; line-height: 1.6; }
+
+.checklist {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.checklist li {
+  font-size: 1.2rem;
+  padding-left: 2.1rem;
+  position: relative;
+  line-height: 1.6;
+}
+.checklist li::before {
+  content: "☐";
+  position: absolute;
+  left: 0;
+  top: -0.05rem;
+  font-size: 1.4rem;
+  color: #0053b3;
+}
+
 /* ── Skills pages ── */
 .page-intro { font-size: 1.25rem; line-height: 1.75; max-width: 720px; margin-bottom: 2rem; }
 .install-banner {

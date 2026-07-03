@@ -9,6 +9,8 @@ header:
     url: "/prompts/"
   - title: "Doctrine IA"
     url: "/doctrine/"
+  - title: "Principes industriels"
+    url: "/principes-industriels/"
   - title: "Cas d'usage IA"
     url: "/cas-usage-ia/"
   - title: "GitHub"
