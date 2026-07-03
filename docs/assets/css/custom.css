@@ -207,6 +207,61 @@
   margin: 2.5rem 0 1rem;
 }
 
+/* ── Cas d'usage IA page ── */
+.qualif-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0 2.5rem;
+}
+.qualif-table td {
+  padding: 0.75rem 1.1rem;
+  border: 1px solid #dee2e6;
+  font-size: 1.15rem;
+}
+.qualif-table td:first-child {
+  font-weight: 700;
+  background: #f8f9fa;
+  width: 260px;
+}
+
+.maturity-scale {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin: 1.5rem 0 1.75rem;
+}
+.maturity-step {
+  flex: 1;
+  min-width: 160px;
+  background: #f8f9fa;
+  border-radius: 0.5rem;
+  border-top: 4px solid #adb5bd;
+  padding: 1.1rem 1rem;
+  text-align: center;
+}
+.maturity-num { font-size: 1.6rem; font-weight: 800; color: #0053b3; line-height: 1; }
+.maturity-label { font-weight: 700; margin-top: 0.35rem; font-size: 1.1rem; }
+.maturity-desc { font-size: 0.95rem; color: #495057; margin-top: 0.35rem; line-height: 1.4; }
+
+.decision-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 1.75rem;
+}
+@media (max-width: 900px) { .decision-grid { grid-template-columns: 1fr; } }
+.decision-card {
+  border-radius: 0.5rem;
+  border-left: 4px solid;
+  padding: 1.1rem 1.4rem;
+}
+.decision-card h4 { margin: 0 0 0.4rem; font-size: 1.2rem; }
+.decision-card p { margin: 0; font-size: 1.05rem; color: #495057; line-height: 1.5; }
+.decision-card--go          { border-color: #1a7f37; background: #e9f7ef; }
+.decision-card--conditional { border-color: #c98a00; background: #fff8e6; }
+.decision-card--standby     { border-color: #6c757d; background: #f1f3f5; }
+.decision-card--nogo        { border-color: #b30000; background: #fdecea; }
+
 /* ── Skills pages ── */
 .page-intro { font-size: 1.25rem; line-height: 1.75; max-width: 720px; margin-bottom: 2rem; }
 .install-banner {

@@ -9,5 +9,7 @@ header:
     url: "/prompts/"
   - title: "Doctrine IA"
     url: "/doctrine/"
+  - title: "Cas d'usage IA"
+    url: "/cas-usage-ia/"
   - title: "GitHub"
     url: "https://github.com/ansforge/ia-claude-marketplace"
