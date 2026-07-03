@@ -111,6 +111,69 @@
   display: inline-block;
 }
 
+/* ── Prompts page ── */
+.prompts-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 2.5rem;
+}
+.prompts-toc a {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0053b3;
+  background: #e7effe;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.prompts-toc a:hover { background: #d6e4fc; }
+
+.prompts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin: 1.5rem 0 3rem;
+}
+@media (max-width: 900px) {
+  .prompts-grid { grid-template-columns: 1fr; }
+}
+
+.prompt-card {
+  border: 1px solid #dee2e6;
+  border-top: 4px solid #0053b3;
+  border-radius: 0.6rem;
+  padding: 1.5rem;
+}
+.prompt-title { font-size: 1.3rem; font-weight: 700; margin: 0 0 0.35rem; }
+.prompt-desc  { font-size: 1.1rem; color: #495057; margin: 0 0 1rem; line-height: 1.6; }
+.prompt-code-wrap { position: relative; }
+.prompt-text {
+  background: #1a1a2e;
+  color: #e2e6ea;
+  padding: 1rem 1.1rem;
+  border-radius: 0.4rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0;
+}
+.copy-btn {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0053b3;
+  background: #e7effe;
+  border: none;
+  border-radius: 0.35rem;
+  padding: 0.3rem 0.7rem;
+  cursor: pointer;
+}
+.copy-btn:hover { background: #d6e4fc; }
+
 /* ── Skills pages ── */
 .page-intro { font-size: 1.25rem; line-height: 1.75; max-width: 720px; margin-bottom: 2rem; }
 .install-banner {

@@ -5,5 +5,7 @@ header:
     url: "/skills-internes/"
   - title: "Skills externes"
     url: "/skills-externes/"
+  - title: "Prompts"
+    url: "/prompts/"
   - title: "GitHub"
     url: "https://github.com/ansforge/ia-claude-marketplace"

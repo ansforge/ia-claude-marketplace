@@ -102,6 +102,13 @@ Claude Code est un assistant IA puissant, mais c'est sa capacité à être <stro
 
 ---
 
+<section id="prompts">
+<h2>Prompts prêts à l'emploi</h2>
+<p>Une sélection de prompts à copier-coller pour la documentation, les user stories, les tests, la revue de code... <a href="{{ '/prompts/' | relative_url }}">Voir tous les prompts →</a></p>
+</section>
+
+---
+
 ## Comment installer un super-pouvoir
 
 <div class="install-steps">
