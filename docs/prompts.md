@@ -1,12 +1,12 @@
 ---
 layout: default
 title: "Prompts prêts à l'emploi"
-subTitle: "À copier-coller dans Claude Code"
+subTitle: "À copier-coller dans une IA"
 permalink: /prompts/
 ---
 
 <p class="page-intro">
-  Une sélection de prompts prêts à coller dans Claude Code pour accélérer les tâches du quotidien :
+  Une sélection de prompts prêts à coller dans une IA pour accélérer les tâches du quotidien :
   rédaction de documentation, user stories, revue de code, tests… Copiez, adaptez les éléments entre
   crochets <code>[ ]</code> et lancez.
 </p>
