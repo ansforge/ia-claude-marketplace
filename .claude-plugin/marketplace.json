@@ -1,5 +1,5 @@
 {
-  "name": "claude-plugins-ans-official",
+  "name": "plugins-ans",
   "description": "Directory of popular Claude Code extensions including development tools, productivity plugins, and MCP integrations",
   "owner": {
     "name": "ANS",
