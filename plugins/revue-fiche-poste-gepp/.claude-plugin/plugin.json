@@ -1,0 +1,8 @@
+{
+  "name": "revue-fiche-poste-gepp",
+  "description": "Skill RH pour revoir une fiche de poste dans une démarche GEPP/GPEC : anticipation des compétences et des effectifs d'un SSTI",
+  "author": {
+    "name": "ANS",
+    "email": "ans-forge@esante.gouv.fr"
+  }
+}

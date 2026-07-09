@@ -33,3 +33,11 @@
   category: "configuration"
   source: "Claude Code (natif)"
   command: "/update-config"
+
+- name: "revue-fiche-poste-gepp"
+  description: "Revue de fiche de poste dans une démarche GEPP/GPEC — anticipe les besoins en compétences et en effectifs d'un SSTI selon une grille en 7 axes."
+  icon: "🧭"
+  category: "rh"
+  source: "ANS Marketplace"
+  command: "/revue-fiche-poste-gepp"
+  internal: true
