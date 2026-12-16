@@ -25,6 +25,74 @@
         "name": "ANS"
       },
       "category": "rh"
+    },
+    {
+      "name": "fhir-france-implementer",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ansforge/interop-skills.git",
+        "path": "fhir-france-implementer",
+        "ref": "main",
+        "sha": "fe0c0cc93639cf7358fe38b04c36ca92d842b997"
+      },
+      "description": "Panorama FHIR France pour développeurs qui produisent des ressources FHIR : version à utiliser, catalogue des IGs, terminologies, gouvernance CI-SIS",
+      "version": "1.1.1",
+      "author": {
+        "name": "ANS"
+      },
+      "category": "interop",
+      "homepage": "https://github.com/ansforge/interop-skills"
+    },
+    {
+      "name": "fhir-france-implementer-en",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ansforge/interop-skills.git",
+        "path": "fhir-france-implementer-en",
+        "ref": "main",
+        "sha": "fe0c0cc93639cf7358fe38b04c36ca92d842b997"
+      },
+      "description": "FHIR France overview for developers producing FHIR resources: which version to use, IG catalogue, terminologies, CI-SIS governance",
+      "version": "1.1.1",
+      "author": {
+        "name": "ANS"
+      },
+      "category": "interop",
+      "homepage": "https://github.com/ansforge/interop-skills"
+    },
+    {
+      "name": "fhir-france-ig-builder",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ansforge/interop-skills.git",
+        "path": "fhir-france-ig-builder",
+        "ref": "main",
+        "sha": "fe0c0cc93639cf7358fe38b04c36ca92d842b997"
+      },
+      "description": "Guide pour les auteurs/éditeurs d'IG FHIR français : démarrer un IG, conventions FSH/SUSHI, workflow Git/GitHub, préparation d'une release",
+      "version": "1.1.0",
+      "author": {
+        "name": "ANS"
+      },
+      "category": "interop",
+      "homepage": "https://github.com/ansforge/interop-skills"
+    },
+    {
+      "name": "fhir-france-ig-builder-en",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ansforge/interop-skills.git",
+        "path": "fhir-france-ig-builder-en",
+        "ref": "main",
+        "sha": "fe0c0cc93639cf7358fe38b04c36ca92d842b997"
+      },
+      "description": "Guide for French FHIR IG authors/editors: starting an IG, FSH/SUSHI conventions, Git/GitHub workflow, release preparation",
+      "version": "1.1.0",
+      "author": {
+        "name": "ANS"
+      },
+      "category": "interop",
+      "homepage": "https://github.com/ansforge/interop-skills"
     }
   ]
 }
