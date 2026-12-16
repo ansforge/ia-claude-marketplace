@@ -40,7 +40,7 @@
       "author": {
         "name": "ANS"
       },
-      "category": "reference",
+      "category": "interop",
       "homepage": "https://github.com/ansforge/interop-skills"
     },
     {
@@ -57,7 +57,7 @@
       "author": {
         "name": "ANS"
       },
-      "category": "reference",
+      "category": "interop",
       "homepage": "https://github.com/ansforge/interop-skills"
     },
     {
@@ -74,7 +74,7 @@
       "author": {
         "name": "ANS"
       },
-      "category": "reference",
+      "category": "interop",
       "homepage": "https://github.com/ansforge/interop-skills"
     },
     {
@@ -91,7 +91,7 @@
       "author": {
         "name": "ANS"
       },
-      "category": "reference",
+      "category": "interop",
       "homepage": "https://github.com/ansforge/interop-skills"
     }
   ]
